@@ -1,0 +1,24 @@
+{
+  "nvim": {
+    "icon": "rectangle-terminal",
+    "label": "nvim",
+    "blockdef": {
+      "meta": {
+        "view": "term",
+        "controller": "cmd",
+        "cmd": "/home/chris/.local/bin/nvim-wave"
+      }
+    }
+  },
+  "opencode": {
+    "icon": "code",
+    "label": "opencode",
+    "blockdef": {
+      "meta": {
+        "view": "term",
+        "controller": "cmd",
+        "cmd": "/home/chris/.local/bin/opencode-wave"
+      }
+    }
+  }
+}

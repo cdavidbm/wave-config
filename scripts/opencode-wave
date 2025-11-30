@@ -1,0 +1,6 @@
+#!/bin/bash
+export TMUX="disable"
+source ~/.bashrc
+export PATH="/home/chris/.local/bin:/home/chris/.opencode/bin:$HOME/.nvm/versions/node/$(ls $HOME/.nvm/versions/node | tail -1)/bin:$PATH"
+opencode "$@"
+exec bash --norc
